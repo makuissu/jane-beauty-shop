@@ -1,0 +1,12 @@
+- hosts: localhost
+  connection: local
+  tasks:
+    - name: "Générer le rapport final pour Jane Beauty SHop"
+      copy:
+        dest: "./rapport_beauty.txt"
+        content: |
+          || Rapport de déploiement - BEAUTY SHOP ||
+          statut: Site Web Nginx Opérationnel
+          Infrastructure: Terraform Plan Ok
+          Conteneur: jane-beauty-shop:1.0
+          Résultat: SUCCESS

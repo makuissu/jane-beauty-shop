@@ -1,0 +1,23 @@
+
+name: CI-CD
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Docker Image
+        run: docker build -t jane-beauty-shop .
+
+      - name: Test Container
+        run: |
+          docker run -d -p 8080:80 --name shop jane-beauty-shop
+          sleep 5

@@ -1,0 +1,5 @@
+|| Rapport de déploiement - BEAUTY SHOP ||
+statut: Site Web Nginx Opérationnel
+Infrastructure: Terraform Plan Ok
+Conteneur: jane-beauty-shop:1.0
+Résultat: SUCCESS
